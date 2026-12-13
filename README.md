@@ -1,4 +1,8 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Akshith Kumar</h1>
+<h3 align="center">A passionate developer from India 🇮🇳 </h3>
+
+Reach out to me:
+<a href="mailto:akakshith.0625@gmail.com">email</a> | <a href="https://linkedin.com/in/akshith-kumar-p">linkedin</a> 
 
 <!--
 **Akshith0625/Akshith0625** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
